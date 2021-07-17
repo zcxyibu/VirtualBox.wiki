@@ -7,3 +7,4 @@ _图形界面安装命令：yum groupinstall "GNOME Desktop" "Graphical Administ
 安装：`rpm -ivh VirtualBox-5.2-5.2.14_123301_el7-1.x86_64.rpm`  
 查看是否安装：`rpm -qa | grep VirtualBox`  
 安装完成后Applications->System Tools->Oracle VMVirtualBox  
+![](https://github.com/zcxyibu/VirtualBox/blob/ce06f57abc97bbecf0d18b6557bcb12620cee3ad/images/1.png)
