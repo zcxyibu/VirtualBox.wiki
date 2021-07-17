@@ -8,3 +8,8 @@ _图形界面安装命令：yum groupinstall "GNOME Desktop" "Graphical Administ
 查看是否安装：`rpm -qa | grep VirtualBox`  
 安装完成后Applications->System Tools->Oracle VMVirtualBox  
 ![](https://github.com/zcxyibu/VirtualBox/blob/ce06f57abc97bbecf0d18b6557bcb12620cee3ad/images/1.png)
+### 全局设定
+打开VirtualBox软件，进入菜单：管理->全局设定  
+![](https://github.com/zcxyibu/VirtualBox/blob/ce06f57abc97bbecf0d18b6557bcb12620cee3ad/images/2.png)  
+/data01/目录为raid5磁盘挂载目录，安装时根据实际情况选择  
+![](https://github.com/zcxyibu/VirtualBox/blob/ce06f57abc97bbecf0d18b6557bcb12620cee3ad/images/4.png)  
