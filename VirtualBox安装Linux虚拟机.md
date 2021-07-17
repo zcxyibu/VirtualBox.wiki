@@ -15,4 +15,28 @@ _图形界面安装命令：yum groupinstall "GNOME Desktop" "Graphical Administ
 ![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/4.png)
 ### 创建虚拟机
 1. 点击“新建”按钮，选择类型Linux，选择对应的版本，这里是Red Hat(64-bit)，也可以根据自己的的实际需求来选择。
-![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/5.png)
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/5.png)  
+2. 根据实际需求选择内存  
+_内存大小计算公式为：（物理机总内存 - 物理机运行所需内存（这里保留了16G）） / 需要虚拟出的服务器台数，即 (256 - 16) / 4 = 60 * 1024 = 61440 MB_  
+3. 选择“现在创建虚拟硬盘->创建->现在创建虚拟硬盘\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/6.png)
+4. 选择虚拟硬盘文件类型。这里选择“VDI”\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/7.png)
+5. 存储在物理硬盘上，这里选择“固定大小”\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/8.png)
+6. 选择文件位置，位置根据自己的实际需求来填写（大小也可以动态分配）\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/9.png)
+7. 完成\
+### 相关设置
+主板\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/11.png)
+处理器\
+查看物理机CPU核数命令：`cat /proc/cpuinfo | grep processor | wc -l`\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/12.png)
+点击右边的光盘图标，选择之前下载好的CentOS-7系统镜像\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/14.png)
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/15.png)
+网络\
+选择桥接模式，选择桥接的网卡，等装好虚拟机系统后，在虚拟机内部设置分配的ip即可。\
+注：_如果要开启多个网卡，第一个网卡必须与物理机对应_\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/16.png)
