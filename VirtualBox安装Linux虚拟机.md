@@ -26,17 +26,31 @@ _内存大小计算公式为：（物理机总内存 - 物理机运行所需内�
 ![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/8.png)
 6. 选择文件位置，位置根据自己的实际需求来填写（大小也可以动态分配）\
 ![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/9.png)
-7. 完成\
+7. 完成
 ### 相关设置
-主板\
-![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/11.png)
-处理器\
+**主板**\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/11.png)  
+**处理器**\
 查看物理机CPU核数命令：`cat /proc/cpuinfo | grep processor | wc -l`\
-![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/12.png)
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/12.png) 
 点击右边的光盘图标，选择之前下载好的CentOS-7系统镜像\
-![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/14.png)
-![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/15.png)
-网络\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/14.png)  
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/15.png)  
+**网络**\
 选择桥接模式，选择桥接的网卡，等装好虚拟机系统后，在虚拟机内部设置分配的ip即可。\
 注：_如果要开启多个网卡，第一个网卡必须与物理机对应_\
-![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/16.png)
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/16.png)  
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/17.png)
+### 虚拟机系统安装
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/19.png)
+### 复制虚机
+在需要复制的虚拟机上右键选择复制\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/21.png)  
+完全复制\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/22.png)
+### 创建数据盘
+点击存储，选择控制器：SATA，点击添加虚拟硬盘按钮\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/23.png)  
+创建新的虚拟盘->VHD->固定大小\
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/24.png) 
+![](https://github.com/zcxyibu/VirtualBox/blob/1cfb9a53ba135a320e7a179f5726bd85b2b3c46a/images/25.png) 
